@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>도각 · 키보드 먼지 털기</title>
+<meta name="description" content="작은 장인이 키보드 위를 돌아다니며 먼지를 텁니다. 키캡을 모아 내 키보드를 맞추고, 그 소리로 편지를 듣습니다.">
+<meta property="og:title" content="도각">
+<meta property="og:description" content="작은 장인이 키보드 위를 돌아다니며 먼지를 텁니다.">
+<meta property="og:image" content="https://dev-fath.github.io/dogak-releases/img/banner.webp">
+<link rel="icon" href="img/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<style>
+  :root { --bg: #f6f4fb; --sheet: #fff; --text: #211d33; --muted: #655f7a; --line: #e0dbee; --accent: #5a3fb8; --shadow: 0 24px 60px -36px rgba(50, 35, 110, .4); }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #141834; --sheet: #1f2550; --text: #f4eeda; --muted: #b3b1cc; --line: #343b70; --accent: #ffc83d; --shadow: 0 24px 60px -28px rgba(0, 0, 0, .7); }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Noto Sans KR", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+  a { color: var(--accent); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+  header { padding: 56px 0 32px; text-align: center; }
+  .icon { width: 96px; height: 96px; border-radius: 22px; display: block; margin: 0 auto 16px; box-shadow: var(--shadow); }
+  h1 { font-size: 40px; line-height: 1.2; margin: 0; }
+  .tag { color: var(--muted); margin: 6px 0 24px; }
+  .art { display: block; width: 100%; height: auto; border-radius: 18px; box-shadow: var(--shadow); }
+  .lead { font-size: 18px; margin: 28px auto 0; max-width: 540px; }
+  .soon { color: var(--muted); font-size: 14px; margin: 14px 0 0; }
+  section { padding: 24px 0; }
+  h2 { font-size: 22px; margin: 0 0 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+  .card { background: var(--sheet); border-radius: 16px; padding: 18px 20px; box-shadow: var(--shadow); }
+  .card h3 { margin: 0 0 6px; font-size: 16px; }
+  .card p { margin: 0; color: var(--muted); font-size: 15px; }
+  .shots { display: grid; gap: 16px; }
+  .shots img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); }
+  ul { margin: 0; padding-left: 20px; }
+  footer { padding: 32px 0 56px; color: var(--muted); font-size: 13px; text-align: center; }
+  footer p { margin: 4px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="icon" src="img/icon.png" alt="도각 아이콘" width="96" height="96">
+    <h1>도각</h1>
+    <p class="tag">키보드 먼지 털기</p>
+    <img class="art" src="img/banner.webp" alt="솔을 든 장인이 커다란 먼지를 터는 그림. 확률형 아이템 포함" width="1024" height="500">
+    <p class="lead">오래 안 쓴 키보드에는 먼지가 앉습니다. 도각은 작은 장인이 솔을 들고 그 먼지를 터는 게임입니다.</p>
+    <p class="soon">안드로이드용으로 준비하고 있습니다.</p>
+  </header>
+
+  <section>
+    <h2>이런 게임입니다</h2>
+    <div class="grid">
+      <div class="card"><h3>가만히 두어도 텁니다</h3><p>장인은 혼자서도 돌아다니며 먼지를 텁니다. 직접 움직일 수도 있습니다.</p></div>
+      <div class="card"><h3>내 키보드의 소리</h3><p>키캡은 한 알씩 모아 끼우고, 스위치와 본체를 바꾸면 소리가 달라집니다. 맞춘 키보드는 바로 쳐 볼 수 있습니다.</p></div>
+      <div class="card"><h3>서윤의 편지</h3><p>멀리 떠난 친구에게 쓴 편지가 내 키보드 소리로 한 글자씩 찍힙니다.</p></div>
+      <div class="card"><h3>시대 키보드</h3><p>1980년대부터의 키보드 여덟 대를 조각을 모아 살리고, 그때의 화면 앞에서 쳐 봅니다.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>화면</h2>
+    <div class="shots">
+      <img src="img/shot_keyboard.webp" alt="키캡을 섞어 끼운 키보드를 쳐 보는 화면" width="1280" height="720" loading="lazy">
+      <img src="img/shot_letter.webp" alt="편지가 한 글자씩 찍히는 화면" width="1280" height="720" loading="lazy">
+      <img src="img/shot_era.webp" alt="1980년대 키보드를 치는 화면" width="1280" height="720" loading="lazy">
+    </div>
+  </section>
+
+  <section>
+    <h2>알아 두실 것</h2>
+    <div class="card">
+      <ul>
+        <li>키캡과 부품은 확률형 뽑기로 얻습니다. 뽑기권은 놀면서 모이고 돈으로 살 수 없습니다. 확률은 뽑기 전에 볼 수 있습니다.</li>
+        <li>인터넷 없이 됩니다. 놀이 기록은 폰 안에만 저장됩니다.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    <p>만든 사람 dev-fath · <a href="mailto:fath.dev.777@gmail.com">fath.dev.777@gmail.com</a></p>
+    <p><a href="privacy.html">개인정보처리방침</a></p>
+  </footer>
+</div>
+</body>
+</html>
